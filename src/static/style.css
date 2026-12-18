@@ -89,3 +89,6 @@ body :is(a,button,select,input,summary):focus-visible{outline:3px solid #da9326;
 @media(max-width:680px){[data-slot=cv-header] h1{font-size:clamp(2rem,8vw,3rem)}.fullcv .course{grid-template-columns:minmax(0,1fr) max-content}.fullcv .course bdi{padding:.2em .4em}.fullcv section{scroll-margin-top:6rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body *{transition:none!important;animation:none!important}}
 @media print{body .actions,.button-row,.cvlinks,.button{display:none!important}.fullcv .identity a,.fullcv .identity p{color:black!important}}
+
+body a.skip-link:not(:focus){position:fixed;left:0;right:auto;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0;margin:0}
+body a.skip-link:focus{position:fixed;left:auto;right:auto;inset-inline-start:1rem;top:1rem;z-index:9999;color:#103e46;background:white;padding:.75rem}
