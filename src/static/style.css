@@ -69,3 +69,23 @@ html[lang=fa] body,html[lang=fa] .fullcv{font-family:Vazirmatn,Tahoma,sans-serif
 .course span{font-size:.92em}.course bdi{font-variant-numeric:tabular-nums;background:#bf943d1c;padding:.2rem .65rem;border-radius:7px;min-width:5rem;text-align:center}
 @media(max-width:680px){.course{grid-template-columns:minmax(0,1fr) auto;gap:.35rem}.course span{grid-row:2}.course bdi{grid-column:2;grid-row:1/3;min-width:0}.fullcv section{margin:1rem 0}.cvlinks{gap:.65rem}}
 @media print{.cvlinks{display:none}.fullcv section,.fullcv .identity{box-shadow:none;background:white;color:black;border:none;padding:0}.identity h2,.identity p,.identity a{color:black}.fullcv h2,.fullcv h3{break-after:avoid}}
+
+@font-face{font-family:ResumeLatin;src:local("Times New Roman"),url("uploads/fonts/en.woff") format("woff");font-display:swap;unicode-range:U+0000-024F,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:ResumePersian;src:local("B Nazanin"),url("uploads/fonts/fa.woff") format("woff");font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+html body,body :where(header,main,footer,nav,aside,dialog,form),body :is(h1,h2,h3,h4,p,a,li,button,select,input,textarea,div,span,small,bdi,strong,summary,label,td,th){
+font-family:ResumeLatin,ResumePersian,"Times New Roman","B Nazanin",serif!important}
+html[lang=fa] body{font-size:1.24rem;line-height:1.85}
+html[lang=fa] body :is(.button,.btn,.cvlinks,.course,.course span,.course bdi,.cvrow small,.eyebrow,.nav a,.site-nav a,.fullcv h3){font-size:1.12rem;letter-spacing:normal}
+body :is(.button,.btn),body [data-slot=cv-header] button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.55em 1em;line-height:1.35;cursor:pointer}
+html body :is(a,button).button.secondary,html body .btn.secondary{background:#e2f4f2!important;color:#103e46!important;border:1px solid #609894!important;opacity:1!important;-webkit-text-fill-color:currentColor}
+html body :is(a,button).button.secondary:is(:hover,:focus-visible),html body .btn.secondary:hover{background:#105663!important;color:#fff!important}
+body :is(a,button,select,input,summary):focus-visible{outline:3px solid #da9326;outline-offset:4px;box-shadow:0 0 0 3px #10293e}
+[data-slot=cv-header] .actions,.button-row{display:flex;flex-wrap:wrap;gap:.65rem}
+.fullcv .identity{padding-block:1.25rem}.fullcv .identity p{line-height:1.65}
+.fullcv .identity a{color:white!important;text-underline-offset:4px}
+.fullcv .course strong,.fullcv .course span{text-align:inherit;direction:inherit}
+.fullcv .course,.cvrow{min-width:0;overflow-wrap:anywhere}
+.fullcv .course bdi{white-space:nowrap}
+@media(max-width:680px){[data-slot=cv-header] h1{font-size:clamp(2rem,8vw,3rem)}.fullcv .course{grid-template-columns:minmax(0,1fr) max-content}.fullcv .course bdi{padding:.2em .4em}.fullcv section{scroll-margin-top:6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body *{transition:none!important;animation:none!important}}
+@media print{body .actions,.button-row,.cvlinks,.button{display:none!important}.fullcv .identity a,.fullcv .identity p{color:black!important}}
