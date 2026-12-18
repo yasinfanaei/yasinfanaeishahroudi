@@ -5,7 +5,14 @@
       "title": "First rank by GPA",
       "issuer": "Semnan University",
       "year": "1402 SH",
-      "description": "Reported in the supplied CV as first in GPA among the 1402 SH entering master's cohort."
+      "description": "Highest GPA in the 2023 entering master’s cohort"
+    },
+    {
+      "id": "school-award",
+      "title": "Lessons from the Quran commendation",
+      "issuer": "Shahid Vakilian Middle School",
+      "year": "",
+      "description": ""
     }
   ]
 }

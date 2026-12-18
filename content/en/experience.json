@@ -6,7 +6,7 @@
       "title": "Research collaboration",
       "organization": "General Department of Economic Affairs and Finance, Semnan",
       "period": "1403 SH",
-      "description": "Research-related collaboration listed in the supplied CV."
+      "description": "Two years of research collaboration"
     },
     {
       "id": "tax-return-paya-1395-1400",
@@ -14,7 +14,7 @@
       "title": "Tax return preparation",
       "organization": "Paya Company",
       "period": "1395–1400 SH",
-      "description": "Preparation and organization of tax declarations."
+      "description": "One year in total at Paya’s post office location"
     },
     {
       "id": "computer-support-1394-1397",
@@ -22,13 +22,13 @@
       "title": "Computer hardware and software support",
       "organization": "Dabbaghpour Passage",
       "period": "1394–1397 SH",
-      "description": "Hardware/software repair and installation."
+      "description": "Two years in total"
     },
     {
       "id": "economics-association-shahrood-1400-1401",
       "category": "service",
       "title": "Economics Scientific Association — Central Council",
-      "organization": "Shahrood University",
+      "organization": "Shahrood University of Technology",
       "period": "1400–1401 SH",
       "description": ""
     },
@@ -46,7 +46,7 @@
       "title": "Association activity",
       "organization": "Iranian Economists Association, Tehran",
       "period": "1404 SH",
-      "description": "Listed under responsibilities in the supplied CV; the specific role title is not stated."
+      "description": ""
     },
     {
       "id": "conference-executive-semnan-1404",
@@ -70,6 +70,22 @@
       "title": "Swimming instruction",
       "organization": "Fajr and Moj Pools, Shahrood",
       "period": "1398–1400 SH",
+      "description": ""
+    },
+    {
+      "id": "kourosh",
+      "category": "professional",
+      "title": "Stock clerk and cashier",
+      "organization": "Kourosh Store",
+      "period": "6 months",
+      "description": ""
+    },
+    {
+      "id": "school-service",
+      "category": "service",
+      "title": "Cultural and social affairs coordinator",
+      "organization": "Islamic Students Association, Shariati High School",
+      "period": "1394 SH",
       "description": ""
     }
   ]

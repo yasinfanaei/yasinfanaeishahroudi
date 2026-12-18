@@ -6,7 +6,7 @@
       "title": "همکاری پژوهشی",
       "organization": "اداره کل امور اقتصادی و دارایی سمنان",
       "period": "1403 SH",
-      "description": "همکاری پژوهشی درج‌شده در رزومه ارسالی."
+      "description": "دو سال همکاری پژوهشی"
     },
     {
       "id": "tax-return-paya-1395-1400",
@@ -14,7 +14,7 @@
       "title": "تهیه و تنظیم اظهارنامه مالیاتی",
       "organization": "شرکت پایا",
       "period": "1395–1400 SH",
-      "description": "تهیه و تنظیم اظهارنامه‌های مالیاتی."
+      "description": "یک سال فعالیت در مجموع، شرکت پایا مستقر در اداره پست"
     },
     {
       "id": "computer-support-1394-1397",
@@ -22,7 +22,7 @@
       "title": "تعمیرات و نصب سخت‌افزار و نرم‌افزار کامپیوتر",
       "organization": "پاساژ دباغ‌پور",
       "period": "1394–1397 SH",
-      "description": "تعمیر و نصب سخت‌افزار و نرم‌افزار."
+      "description": "دو سال فعالیت در مجموع"
     },
     {
       "id": "economics-association-shahrood-1400-1401",
@@ -46,7 +46,7 @@
       "title": "فعالیت در انجمن اقتصاددانان ایران",
       "organization": "انجمن اقتصاددانان ایران، تهران",
       "period": "1404 SH",
-      "description": "این مورد در بخش مسئولیت‌های رزومه درج شده و عنوان دقیق مسئولیت مشخص نشده است."
+      "description": ""
     },
     {
       "id": "conference-executive-semnan-1404",
@@ -70,6 +70,22 @@
       "title": "آموزش شنا",
       "organization": "استخر فجر و موج شاهرود",
       "period": "1398–1400 SH",
+      "description": ""
+    },
+    {
+      "id": "kourosh",
+      "category": "professional",
+      "title": "انباردار و صندوقدار",
+      "organization": "فروشگاه کوروش",
+      "period": "۶ ماه",
+      "description": ""
+    },
+    {
+      "id": "school-service",
+      "category": "service",
+      "title": "مسئول فرهنگی و امور اجتماعی",
+      "organization": "انجمن اسلامی دانش‌آموزان دبیرستان شریعتی",
+      "period": "1394 SH",
       "description": ""
     }
   ]

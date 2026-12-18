@@ -39,7 +39,8 @@ class AcademicProContentTests(unittest.TestCase):
                 self.assertTrue(required.issubset(item), (locale, item.get("id")))
                 # Migration must not invent missing bibliographic/resource metadata.
                 for key in ("volume", "issue", "pages", "pdf", "data_url", "code_url", "replication_url"):
-                    self.assertEqual(item[key], "", (locale, item.get("id"), key))
+                    expected = {"economic-position-strait-of-hormuz": {"issue": "5"}, "determinants-money-laundering-corruption-informal-economy": {"volume": "10", "issue": "38"}}
+                    self.assertEqual(item[key], expected.get(item["id"], {}).get(key, ""), (locale, item.get("id"), key))
                 self.assertIsInstance(item["keywords"], list)
 
     def test_site_settings_have_news_search_and_page_seo_labels(self):

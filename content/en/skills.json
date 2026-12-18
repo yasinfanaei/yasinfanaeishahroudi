@@ -1,20 +1,40 @@
 {
   "groups": [
     {
-      "id": "econometrics-statistics",
-      "title": "Econometrics & statistics",
-      "items": ["EViews", "Applied econometrics with EViews", "Statistical methods with SPSS", "Probability with R", "Nonparametric methods"]
+      "id": "methods",
+      "title": "Methods and software",
+      "items": [
+        "Applied econometrics, cross-sectional and panel data analysis, economic policy analysis · Python, R, EViews, SPSS, SmartPLS, Excel, Power BI"
+      ]
     },
     {
-      "id": "programming-data",
-      "title": "Programming & data tools",
-      "items": ["R", "Regression with Python and R", "Sampling with Python and R", "Power BI", "Advanced Excel", "SmartPLS"]
-    },
-    {
-      "id": "economic-methods",
-      "title": "Economic methods & professional training",
-      "items": ["Social Accounting Matrix", "Economic diplomacy", "Research-paper writing workshops", "Professional Financial Economics"]
+      "id": "courses",
+      "title": "Courses and workshops",
+      "items": [
+        "Professional Financial Economics · Oxford Edu (UK) · 600 h",
+        "Student Parliament, parliamentary representative simulation · Islamic Consultative Assembly · 90 h",
+        "Economic diplomacy · Imam Sadiq University · 30 h",
+        "Economic accounting matrix · Economics Society, University of Tehran · 6 h",
+        "EViews · Economics Society, University of Tehran · 8 h",
+        "Applied econometrics with EViews · Economics Society, Semnan University · 4 h",
+        "SmartPLS · Economics Society, Semnan University · 10 h",
+        "Statistical methods using SPSS · Shahid Chamran University of Ahvaz · 20 h",
+        "Probability I using R · Shahid Chamran University of Ahvaz · 20 h",
+        "Regression using Python and R · Shahid Chamran University of Ahvaz · 24 h",
+        "Nonparametric methods and software applications · Shahid Chamran University of Ahvaz · 8 h",
+        "Sampling using Python and R · Shahid Chamran University of Ahvaz · 24 h",
+        "R software · Economics Society, Shahrood University of Technology · 12 h",
+        "Advanced Excel · Economics Society, Shahrood University of Technology · 10 h",
+        "Power BI · Statistics Society, Shiraz University · 10 h",
+        "ICDL · Technical and Vocational Training Organization · 300 h",
+        "Academic writing workshop · Pars Pazhouheh Resources Institute · 15 h",
+        "LinkedIn · Forest Science and Engineering Society, University of Tabriz · 3 h",
+        "Prezi · Forest Science and Engineering Society, University of Tabriz · 3 h",
+        "First aid and injections · Red Crescent Society · 40 h",
+        "Volunteer skills · Red Crescent Society · 30 h",
+        "Quran reading and fluency, Level 1 · General Directorate of Islamic Propagation · 46 h"
+      ]
     }
   ],
-  "note": "These entries reflect documented courses and workshops; no proficiency level is inferred beyond what the supplied CV supports."
+  "note": ""
 }

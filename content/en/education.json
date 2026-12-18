@@ -5,26 +5,35 @@
       "degree": "PhD in Public Economics",
       "institution": "Semnan University",
       "field": "Public Economics",
-      "period": "In progress",
-      "gpa": "",
-      "note": ""
+      "period": "Oct 2025 – present",
+      "gpa": "18.46/20",
+      "note": "Current GPA"
     },
     {
       "id": "ma-theoretical-economics-semnan",
       "degree": "M.A. in Theoretical Economics",
       "institution": "Semnan University",
       "field": "Theoretical Economics",
-      "period": "",
+      "period": "Sep 2023 – Sep 2025",
       "gpa": "18.89/20",
-      "note": "Completion date omitted because the date reported in the supplied Persian CV is chronologically inconsistent with other education information."
+      "note": ""
     },
     {
       "id": "ba-economics-shahrood",
-      "degree": "B.A. in Economics",
+      "degree": "Bachelor’s degree in Economics",
       "institution": "Shahrood University of Technology",
       "field": "Economics",
-      "period": "",
+      "period": "Oct 2018 – Mar 2023",
       "gpa": "17.83/20",
+      "note": ""
+    },
+    {
+      "id": "high-school",
+      "degree": "High school diploma in Mathematics and Physics",
+      "field": "Mathematics and Physics",
+      "institution": "Shahed High School",
+      "gpa": "17.13/20",
+      "period": "June 2018",
       "note": ""
     }
   ]
